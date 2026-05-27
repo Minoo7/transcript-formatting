@@ -1,0 +1,5 @@
+name: "@minoo/transcript-formatting"
+version: 1.0.0
+description: Transcript formatting skill that cleans raw captions without rewriting meaning
+keywords: [transcript, captions, youtube, formatting, skill]
+license: MIT
